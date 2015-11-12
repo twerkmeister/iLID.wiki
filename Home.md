@@ -8,7 +8,9 @@ ffmpeg -i 0cc6fbdd-6aa5-4d51-9dd3-53047cfc609c.wav -ss 60 -i ../../Feelin\ Good.
 ```
 
 ### Create spectrogram
-Input file is trimmed to certain length (here 1sec) 
+
+Input file is trimmed to certain length (here 1sec)
+ 
 Output is with white background (`-r`) and without axes/titles (`-l`)
 
 ```

@@ -4,7 +4,7 @@ Welcome to the iLID wiki!
 second audio file is offseted by 60 seconds `-ss 60`
 
 ```
-ffmpeg -i 0cc6fbdd-6aa5-4d51-9dd3-53047cfc609c.wav -ss 60 -i ../../Feelin\ Good.mp3 -filter_complex amerge -c:a libmp3lame -q:a 4 output.mp3
+ffmpeg -i input1.wav -ss 60 -i input2.mp3 -filter_complex amerge -c:a libmp3lame -q:a 4 output.mp3
 ```
 
 ### Create spectrogram

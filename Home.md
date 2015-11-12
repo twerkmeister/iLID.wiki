@@ -1,5 +1,10 @@
 Welcome to the iLID wiki!
 
+### Download all videos from a Youtube user
+```
+youtube-dl --extract-audio --audio-format mp3 ytuser:kernassipro
+```
+
 #### Mix Two Audio Files
 second audio file is offseted by 60 seconds `-ss 60`
 
